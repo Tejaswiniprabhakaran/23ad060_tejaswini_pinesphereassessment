@@ -1,50 +1,122 @@
-# Welcome to your Expo app 👋
+# 📱 PineSphere Assessment – Quiz & Flashcard App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Created by:** Tejaswini R P  
+**Roll No:** 23AD060  
 
-## Get started
+---
 
-1. Install dependencies
+## 📌 Project Overview
 
-   ```bash
-   npm install
-   ```
+This project is a full-stack mobile application built using Expo (React Native) for the frontend and FastAPI for the backend.  
+It provides an interactive learning experience through quizzes and flashcards and is fully runnable as an Android app using Expo EAS.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🧩 Features
 
-In the output, you'll find options to open the app in a
+### Quiz Module
+- Topic-based quizzes
+- Multiple-choice questions
+- Timer-based flow
+- Animated transitions
+- Result summary screen
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Flashcard Memory Game
+- Categories: Animals, Birds, Instruments
+- Difficulty levels: Easy, Medium, Hard
+- Optional timer mode
+- Sound effects and haptic feedback
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Progress Page
+- UI-only progress visualization
+- Graph-style progress bars
+- Back navigation
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠️ Tech Stack
 
-```bash
-npm run reset-project
+### Frontend
+- Expo (React Native)
+- TypeScript
+- Expo Router
+- Expo AV (Video & Audio)
+- React Native Animated API
+
+### Backend
+- FastAPI
+- Python
+- REST APIs
+- In-memory data storage
+
+### Build & Deployment
+- Expo CLI
+- EAS CLI
+- Android Preview Build
+
+---
+
+## 📁 Project Structure
+
+```
+app/
+ ├── (tabs)/
+ │   ├── quizzes.tsx
+ │   ├── quiz.tsx
+ │   ├── flashcards.tsx
+ │   ├── flashcard-play.tsx
+ │   └── progress.tsx
+ ├── services/
+ │   └── api.ts
+ ├── data/
+ │   └── flashcardData.ts
+assets/
+backend/
+ └── app.py
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ▶️ Running the Project
 
-To learn more about developing your project with Expo, look at the following resources:
+### Backend
+```bash
+cd backend
+pip install fastapi uvicorn
+uvicorn app:app --reload
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Frontend
+```bash
+npm install
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 📦 Android App Build (EAS)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npx expo login
+eas build --platform android --profile preview
+```
+
+Scan the generated QR code to install the app on your Android device.
+
+---
+
+## 🎓 Learning Outcomes
+
+- Full-stack development
+- API integration
+- Mobile app deployment
+- Debugging platform-specific issues
+
+---
+
+## 👩‍💻 Author
+
+**Tejaswini R P**  
+**Roll No:** 23AD060  
+
+
